@@ -1,0 +1,42 @@
+[[TypeDBDriverClib]]
+arch = "aarch64"
+git-tree-sha1 = "bf5dc7bd3d22c926cfd4ca8064e147ada8df2dac"
+os = "macos"
+
+    [[TypeDBDriverClib.download]]
+    sha256 = "2ae46953985d5093f32c046322c936af4f5e488c9485c0819cf0bdc97a36d416"
+    url = "https://github.com/JuliaBinaryWrappers/TypeDBDriverClib_jll.jl/releases/download/TypeDBDriverClib-v3.8.1+0/TypeDBDriverClib.v3.8.1.aarch64-apple-darwin.tar.gz"
+[[TypeDBDriverClib]]
+arch = "aarch64"
+git-tree-sha1 = "1d1560c0b26c21678ae780dc230dc95314de76d7"
+libc = "glibc"
+os = "linux"
+
+    [[TypeDBDriverClib.download]]
+    sha256 = "ee0d70c21e561fea7fce7be74b52e1b709752c73f45acc32aeb4026e8b1e52af"
+    url = "https://github.com/JuliaBinaryWrappers/TypeDBDriverClib_jll.jl/releases/download/TypeDBDriverClib-v3.8.1+0/TypeDBDriverClib.v3.8.1.aarch64-linux-gnu.tar.gz"
+[[TypeDBDriverClib]]
+arch = "x86_64"
+git-tree-sha1 = "55559a3bc5c351a4438387bcc70d653d6fae5ba3"
+os = "macos"
+
+    [[TypeDBDriverClib.download]]
+    sha256 = "2197ed893638cdd96238f999436cb8208fa66ea6375f350cc8904893ee591a86"
+    url = "https://github.com/JuliaBinaryWrappers/TypeDBDriverClib_jll.jl/releases/download/TypeDBDriverClib-v3.8.1+0/TypeDBDriverClib.v3.8.1.x86_64-apple-darwin.tar.gz"
+[[TypeDBDriverClib]]
+arch = "x86_64"
+git-tree-sha1 = "600fb19ab36318beda7d1af6e576ff4b051a49ca"
+libc = "glibc"
+os = "linux"
+
+    [[TypeDBDriverClib.download]]
+    sha256 = "bb2bed64c1c60829a0755ba39e67fc787e0982834c771a4e835e1d00ea8ad2a1"
+    url = "https://github.com/JuliaBinaryWrappers/TypeDBDriverClib_jll.jl/releases/download/TypeDBDriverClib-v3.8.1+0/TypeDBDriverClib.v3.8.1.x86_64-linux-gnu.tar.gz"
+[[TypeDBDriverClib]]
+arch = "x86_64"
+git-tree-sha1 = "194ecf535fbbdda781f2141890b920e8c09b2206"
+os = "windows"
+
+    [[TypeDBDriverClib.download]]
+    sha256 = "3903a63218aff04a9cd36cb8ffdfe14b37b86931a66f712a5d083113fbdae668"
+    url = "https://github.com/JuliaBinaryWrappers/TypeDBDriverClib_jll.jl/releases/download/TypeDBDriverClib-v3.8.1+0/TypeDBDriverClib.v3.8.1.x86_64-w64-mingw32.tar.gz"
